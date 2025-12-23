@@ -1,0 +1,10 @@
+langchain-community==0.3.28
+wikipedia==1.4.0
+crewai==0.95.0
+crewai-tools==0.33.0
+dateparser==1.2.2
+pandas==2.2.3
+litellm==1.76.0
+google-adk==1.22.0
+python-json-logger==4.0.0
+requests==2.32.3
